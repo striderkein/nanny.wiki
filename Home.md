@@ -4,5 +4,9 @@ Welcome to the nanny wiki!
 
 ### 設定値の取得
 
+参考:
+- https://auto-worker.com/blog/?p=7793
+- [getProperties - GAS 公式](https://developers.google.com/apps-script/reference/properties/properties?hl=ja#getProperties())
+
 かつては `ScriptProperties.getProperty(‘プロパティキー’)` で取得できたが 2023-06 でサポート終了した
 → 現在は `PropertiesService.getScriptProperties().getProperty('プロパティキー’)` を使うべき
