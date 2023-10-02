@@ -2,6 +2,8 @@ Welcome to the nanny wiki!
 
 ## GAS
 
+LINE bot と GAS の連携は初めてだったので [ここ](https://sskshogo.com/2022/10/22/989/) を参考に実装していった。
+
 ### 設定値の取得
 
 参考:
