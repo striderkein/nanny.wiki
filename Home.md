@@ -6,13 +6,17 @@ LINE bot と GAS の連携は初めてだったので初期設定等は [ここ]
 
 ### 設定値の取得
 
-参考:
-- https://auto-worker.com/blog/?p=7793
-- [getProperties - GAS 公式](https://developers.google.com/apps-script/reference/properties/properties?hl=ja#getProperties())
-
 かつては `ScriptProperties.getProperty(‘プロパティキー’)` で取得できたが 2023-06 でサポート終了した
 → 現在は `PropertiesService.getScriptProperties().getProperty('プロパティキー’)` を使うべき
 
 ## ローカルで開発するには
 
 [clasp](https://github.com/google/clasp) を使うのがよかろう
+
+## 参考情報
+
+- **LINE**
+  - [Messaging API リファレンス](https://developers.line.biz/ja/reference/messaging-api/)
+- **GAS**
+  - https://auto-worker.com/blog/?p=7793
+  - [getProperties - GAS 公式](https://developers.google.com/apps-script/reference/properties/properties?hl=ja#getProperties())
