@@ -19,4 +19,5 @@ LINE bot と GAS の連携は初めてだったので初期設定等は [ここ]
   - [Messaging API リファレンス](https://developers.line.biz/ja/reference/messaging-api/)
 - **GAS**
   - [スクリプトプロパティの取得方法](https://auto-worker.com/blog/?p=7793)
+  - [PropertiesService - GAS 公式](https://developers.google.com/apps-script/guides/properties?hl=ja)
   - [getProperties - GAS 公式](https://developers.google.com/apps-script/reference/properties/properties?hl=ja#getProperties())
