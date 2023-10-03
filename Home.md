@@ -9,6 +9,10 @@ LINE bot（というか「公式アカウント」？） と GAS の連携は初
 かつては `ScriptProperties.getProperty(‘プロパティキー’)` で取得できたが 2023-06 でサポート終了した
 → 現在は `PropertiesService.getScriptProperties().getProperty('プロパティキー’)` を使うべき
 
+### ライブラリはどうやって探す？
+
+[ここ](https://github.com/contributorpw/google-apps-script-awesome-list) にリンク集がある
+
 ## ローカルで開発するには
 
 [clasp](https://github.com/google/clasp) を使うのがよかろう
