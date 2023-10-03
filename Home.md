@@ -2,7 +2,7 @@ Welcome to the nanny wiki!
 
 ## GAS
 
-LINE bot と GAS の連携は初めてだったので初期設定等は [ここ](https://sskshogo.com/2022/10/22/989/) を参考に作業した。
+LINE bot（というか「公式アカウント」？） と GAS の連携は初めてだったので初期設定等は [ここ](https://sskshogo.com/2022/10/22/989/) を参考に作業した。
 
 ### 設定値の取得
 
